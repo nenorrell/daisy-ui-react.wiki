@@ -25,5 +25,6 @@
   - [Menu](Menu)
   - [Menu Item](Menu-Item)
 
-### Common Params
+### Common Props
 - [Variants](Variants)
+- [Size](Size)
