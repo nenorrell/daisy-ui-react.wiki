@@ -1,4 +1,4 @@
-- [Home](Home)
+- [Home](/)
 - [Setup](Setup)
   - [Installing dependencies](Setup#install-daisy-ui)
   - [Setting up Daisy UI react components](Setup#installation--setup-of-daisy-ui-react-components)
