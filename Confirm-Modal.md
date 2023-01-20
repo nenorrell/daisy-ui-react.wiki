@@ -10,7 +10,7 @@ For Modal styling specifics, please see: https://daisyui.com/components/modal/
 | --- | --- | --- | --- | --- |
 | `id` | string | optional |  | The id of the modal element. |
 | `className` | string | optional |  | The class name to apply on the modal element. |
-| `variant` | string | optional | "neutral" | The color variant of the modal. |
+| `variant` | [Variant](Variants#variant)| optional | "neutral" | The color variant of the modal. |
 | `isOpen` | boolean | required |  | Indicates whether the modal is open or closed. |
 | `position` | string | optional | "middle" | The position of the modal. The options are "bottom" and "middle". |
 | `closeButtonVariant` | string | optional |  | The variant of the close button. |
