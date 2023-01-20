@@ -4,21 +4,23 @@ For styling specifics, see: https://daisyui.com/components/button/
 
 ## Props
 
-| Prop        | Type                                            | Default | Description                                                                                             |
-|-------------|-------------------------------------------------|---------|---------------------------------------------------------------------------------------------------------|
-| `buttonText`| `string`                                        | `""`    | The text to be displayed on the button.                                                                  |
-| `size`      | [Button Size](Size#button-size)                | `"md"` | The size of the button.                                                                                 |
-| `className` | `string`                                        | `""`    | Custom classes to apply to the button.                                                                |
-| `variant`   | [Baseless Variant](Variants#baseless-variant)| `"neutral"` | The color variant of the button.                                                                        |
-| `onClick`   | `MouseEventHandler`                             | `undefined`| Function to be executed when the button is clicked.                                                      |
-| `isGhost`   | `boolean`                                       | `false` | If true, the button will have a ghost style.                                                           |
-| `isLink`    | `boolean`                                       | `false` | If true, the button will have a link style.                                                            |
-| `isOutline` | `boolean`                                       | `false` | If true, the button will have an outline style.                                                        |
-| `isDisabled`| `boolean`                                       | `false` | If true, the button will be disabled.                                                                  |
-| `isGlass`   | `boolean`                                       | `false` | If true, the button will have a glass style.                                                           |
-| `isLoading` | `boolean`                                       | `false` | If true, the button will have a loading spinner.                                                       |
-| `noAnimation`| `boolean`                                      | `false` | If true, the button will not have animation.                                                           |
-| `shape`     | `"circle"`, `"square"`                          | `"square"` | The shape of the button.                                                                                |
+| Name | Type | Required | Default | Description |
+|------|------|----------|---------|-------------|
+| `id` | `string` | Optional |  | The id of the button element |
+| `className` | `string` | Optional |  | Additional class names to apply to the button |
+| `size` | [Button Size](Size#button-size) | Optional | `"md"` | The size of the button, can be `"xs"`, `"sm"`, `"md"`, or `"lg"` |
+| `variant`   | [Baseless Variant](Variants#baseless-variant) | optional | `"neutral"` | The color variant of the button.|
+| `onClick` | `MouseEventHandler<HTMLButtonElement>` | Optional |  | Callback function that is called when the button is clicked |
+| `isGhost` | `boolean` | Optional | `false` | If `true`, the button will have a ghost style |
+| `isLink` | `boolean` | Optional | `false` | If `true`, the button will have a link style |
+| `isOutline` | `boolean` | Optional | `false` | If `true`, the button will have an outline style |
+| `isDisabled` | `boolean` | Optional | `false` | If `true`, the button will be disabled |
+| `isGlass` | `boolean` | Optional | `false` | If `true`, the button will have a glass style |
+| `isLoading` | `boolean` | Optional | `false` | If `true`, the button will have a loading spinner |
+| `noAnimation` | `boolean` | Optional | `false` | If `true`, the button will not have any hover/active animations |
+| `shape` | `"circle"` &#124; `"square"` | Optional |  | The shape of the button, can be `"circle"` or `"square"` |
+
+
 
 ## Examples
 
