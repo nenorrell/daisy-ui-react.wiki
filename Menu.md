@@ -6,12 +6,12 @@ For styling specifics, please see: https://daisyui.com/components/menu/
 
 | Name | Type | Default | Required | Description |
 |------|------|---------|----------|-------------|
-| id | string |  |  | The HTML id attribute for the menu |
-| className | string |  |  | Additional class names to be added to the menu |
-| variant | Variant | "neutral" |  | The variant color of the menu |
-| type | "vertical" &#124; "horizontal" | "vertical" |  | The type of menu to be rendered |
-| tabIndex | number |  |  | The tabIndex of the menu |
-| children | ReactNode |  | Yes | The content to be rendered inside the menu |
+| `id` | string |  |  | The HTML id attribute for the menu |
+| `className` | string |  |  | Additional class names to be added to the menu |
+| `variant` | Variant | "neutral" |  | The variant color of the menu |
+| `type` | "vertical" &#124; "horizontal" | "vertical" |  | The type of menu to be rendered |
+| `tabIndex` | number |  |  | The tabIndex of the menu |
+| `children` | ReactNode |  | Yes | The content to be rendered inside the menu |
 
 ## example
 
