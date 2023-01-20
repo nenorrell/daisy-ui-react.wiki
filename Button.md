@@ -7,9 +7,9 @@ For styling specifics, see: https://daisyui.com/components/button/
 | Prop        | Type                                            | Default | Description                                                                                             |
 |-------------|-------------------------------------------------|---------|---------------------------------------------------------------------------------------------------------|
 | `buttonText`| `string`                                        | `""`    | The text to be displayed on the button.                                                                  |
-| `size`      | `"small"`, `"medium"`, `"large"`                | `"medium"` | The size of the button.                                                                                 |
+| `size`      | [Button Size](Size#button-size)                | `"md"` | The size of the button.                                                                                 |
 | `className` | `string`                                        | `""`    | Custom classes to apply to the button.                                                                |
-| `variant`   | `"neutral"`, `"primary"`, `"secondary"`, `"danger"`| `"neutral"` | The color variant of the button.                                                                        |
+| `variant`   | [Baseless Variant](Variants#baseless-variant)| `"neutral"` | The color variant of the button.                                                                        |
 | `onClick`   | `MouseEventHandler`                             | `undefined`| Function to be executed when the button is clicked.                                                      |
 | `isGhost`   | `boolean`                                       | `false` | If true, the button will have a ghost style.                                                           |
 | `isLink`    | `boolean`                                       | `false` | If true, the button will have a link style.                                                            |
