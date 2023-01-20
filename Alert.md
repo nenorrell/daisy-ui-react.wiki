@@ -4,11 +4,12 @@ For styling specifics, please see: https://daisyui.com/components/alert/
 
 ## Props
 
-| Prop        | Type                                            | Default | Description                                                                                             |
-|-------------|-------------------------------------------------|---------|---------------------------------------------------------------------------------------------------------|
-| `className` | `string`                                        | `undefined`    | Custom classes to apply to the alert.                                    |
-| `variant`   | `"neutral"`, `"primary"`, `"secondary"`, `"danger"`| `"neutral"` | The color variant of the alert.                  |
-| `onClick`   | `MouseEventHandler`                             | `undefined`| Function to be executed when the alert is clicked.                                                      |
+| Name | Type | Required | Default | Description |
+|------|------|----------|---------|-------------|
+| `className` | string | optional |  | Custom classes to apply to the alert |
+| `variant` | [Status Variant](Variants#status-variant)| optional | "neutral"  | The color variant of the alert |
+| `onClick` | `MouseEventHandler` | optional | | Function to be executed when the alert is clicked.|
+
 
 ## Examples
 ```javascript
