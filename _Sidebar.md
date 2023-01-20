@@ -24,3 +24,6 @@
 - Menu
   - [Menu](Menu)
   - [Menu Item](Menu-Item)
+
+### Common Params
+- [Variants](Variants)
