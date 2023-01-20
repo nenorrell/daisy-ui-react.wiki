@@ -9,7 +9,7 @@ For Modal styling specifics, please see: https://daisyui.com/components/modal/
 | `id` | string | optional | - | The id of the modal |
 | `isOpen` | boolean | required | - | Whether the modal is open or not |
 | `closeHandler` | function | required | - | Function to be called when the modal is closed |
-| `variant` | string | optional | `"neutral"` | The color variant of the modal |
+| `variant` | [Variant](Variants#variant)| optional | `"neutral"` | The color variant of the modal |
 | `position` | string | optional | `"middle"` | The position of the modal |
 | `className` | string | optional | - | Additional className to be added to the modal |
 | `cornerClose` | boolean | optional | `false` | Whether the modal should have a close button in the corner or not |
