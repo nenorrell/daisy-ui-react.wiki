@@ -1,7 +1,3 @@
-⬅️ [Back to home]()
-
-## Button
-
 Use Daisy's custom button styles with support for multiple sizes, states, and more.
 
 For styling specifics, see: https://daisyui.com/components/button/
