@@ -1,4 +1,4 @@
-A menu component that can be rendered either horizontally or vertically. Typically used with the [MenuItem component](MenuItem.md) for Menu Items, but will also accept children of any kind.
+A menu component that can be rendered either horizontally or vertically. Typically used with the [Menu Item component](Menu-Item) for Menu Items, but will also accept children of any kind.
 
 For styling specifics, please see: https://daisyui.com/components/menu/
 
