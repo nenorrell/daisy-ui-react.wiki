@@ -1,4 +1,4 @@
-- [Home](https://github.com/nenorrell/daisy-ui-react/wiki)
+- [Home](Home)
 - [Setup](Setup)
   - [Installing dependencies](Setup#install-daisy-ui)
   - [Setting up Daisy UI react components](Setup#installation--setup-of-daisy-ui-react-components)
