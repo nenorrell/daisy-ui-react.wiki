@@ -1,7 +1,5 @@
 - Home
-- [Getting Started](Getting-Started)
-  - [Installation](Getting-Started#installation)
-  - [Usage](Getting-Started#usage)
+- [Setup](Setup)
 
 ## Components
 ### Actions
