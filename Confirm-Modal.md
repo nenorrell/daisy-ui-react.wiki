@@ -1,6 +1,6 @@
 The `ConfirmModal` component is a reusable confirm modal component that can be used to create various types of confirm modals, such as delete confirmations and form submission confirmations.
 
-It is built on top of the [ModalFrame Component](ModalFrame.md)
+It is built on top of the [Modal Frame Component](Modal-Frame)
 
 For Modal styling specifics, please see: https://daisyui.com/components/modal/
 
