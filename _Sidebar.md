@@ -9,7 +9,8 @@
 
 ### Actions
 - [Button](Button)
-- [Dropdown](Dropdown)
+- Dropdown
+  - [Dropdown](Dropdown)
   - [Dropdown Menu](Dropdown#dropdown-menu)
 - Modals
   - [Modal Frame](Modal-Frame)
@@ -20,7 +21,8 @@
 - [Alert](Alert)
 - [Avatar](Avatar)
 - [Badge](Badge)
-- [Card](Card)
+- Card
+  - [Card](Card)
   - [Card Body](Card#card-body)
   - [Card Title](Card#card-title)
   - [Card Actions](Card#card-actions)
