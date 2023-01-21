@@ -19,6 +19,7 @@
 - [Alert](Alert)
 - [Avatar](Avatar)
 - [Badge](Badge)
+- [Card](Card)
 - Collapses
   - [Collapse](Collapse)
   - [Simple Collapse](Simple-Collapse)
