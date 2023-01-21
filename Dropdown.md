@@ -20,13 +20,13 @@ For styling specifics, please see https://daisyui.com/components/dropdown/
 ## Examples
 
 ```Javascript
-import { Dropdown, MenuItem} from 'daisy-ui-react-components';
+import { Button, Dropdown, MenuItem} from 'daisy-ui-react-components';
 
 const SomeComponent = ()=>{
     return (
         <Dropdown
             menuClassName="shadow w-52"
-            variant="primary"
+            variant="base-200"
             button={<Button className="m-2">Test Dropdown</Button>}
         >
             <MenuItem isTitle>Test Title</MenuItem>
