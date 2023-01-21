@@ -2,14 +2,15 @@ Badge component is a simple component used to provide a visual representation of
 
 ## Props
 
-| Property        | Type           | Description  |
-| ------------- |:-------------:| :-----|
-| size      | `Size` | Size of the Badge component. Accepted values are "xs", "sm", "md", "lg". Default value is "md".|
-| className      | `string` | Additional class name for customizing the component. Useful for spacing, sizing, etc|
-| variant      | `BaselessVariant` | Color variant of the Badge component. Accepted values are "neutral", "primary", "secondary", "success", "danger", "warning". Default value is "neutral".|
-| onClick      | `MouseEventHandler` | Event handler for click event on the component.|
-| isGhost      | `boolean` | Changes the component style to a ghost variant.|
-| isOutline      | `boolean` | Changes the component style to an outline variant.|
+| Name | Type | Required | Default | Description |
+|------|------|----------|---------|-------------|
+| `size` | [Size](Size#size) | Optional | `"md"` | The size of the badge |
+| `variant`   | [Baseless Variant](Variants#baseless-variant) | optional | `"neutral"` | The color variant of the badge.|
+| `className` | `string` | Optional |  | Additional class names to apply to the badge|
+| `onClick` | `MouseEventHandler<HTMLButtonElement>` | Optional |  | Callback function that is called when the badge is clicked |
+| `isGhost` | `boolean` | Optional | `false` | If `true`, the badge will have a ghost style |
+| `isOutline` | `boolean` | Optional | `false` | If `true`, the badge will have an outline style |
+
 
 ## Example
 
