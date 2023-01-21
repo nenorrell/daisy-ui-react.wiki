@@ -6,8 +6,10 @@
   - [Pull Request Guidelines](Pull-Request-Guidelines)
 
 ## Components
+
 ### Actions
 - [Button](Button)
+- [Dropdown](Dropdown)
 - Modals
   - [Modal Frame](Modal-Frame)
   - [Modal](Modal)
