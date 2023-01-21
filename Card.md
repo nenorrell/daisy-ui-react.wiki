@@ -1,7 +1,11 @@
+Cards are used to group and display content in a way that is easily readable.
+
+For styling specifics, please see https://daisyui.com/components/card/
+
 # Card
+This is the main Card wrapper. Use the other card building block components below in unison with this component to build your cards in a variety of different ways & layouts. 
 
 ## props
-
 |Name|Type|Required|Default|Description|
 |--- |--- |--- |--- |--- |
 |`id`|string|Optional||The HTML id attribute of the card.|
@@ -14,6 +18,7 @@
 
 
 # Card Body
+The body section of the card.
 
 ## props
 |Name|Type|Required|Default|Description|
@@ -23,6 +28,7 @@
 
 
 # Card Title
+The title section of the card. Typically a child of `CardBody`
 
 ## props
 |Name|Type|Required|Default|Description|
@@ -31,6 +37,7 @@
 |`className`|string|Optional| |Custom classes to apply to the card title section.|
 
 # Card Actions
+The actions section of the card. Typically a child of `CardBody`.
 
 ## props
 |Name|Type|Required|Default|Description|
