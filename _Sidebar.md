@@ -19,8 +19,9 @@
 - [Alert](Alert)
 - [Avatar](Avatar)
 - [Badge](Badge)
-- [Collapse](Collapse)
-- [Simple Collapse](Simple-Collapse)
+- Collapses
+  - [Collapse](Collapse)
+  - [Simple Collapse](Simple-Collapse)
 
 ### Navigation
 - Menu
