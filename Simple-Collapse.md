@@ -4,14 +4,14 @@ The SimpleCollapse component is built on top of the `Collapse` component, only a
 
 ## Props
 
-| Prop             | Type                                                | Default | Description                                                                                                                                                                                                 |
-|------------------|--------------------------------------------------------|---------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `headerContent`  | `string` or `ReactNode`                               |         | The content for the collapse header.                                                                                                                                                                         |
-| `leftIcon`       | `ComponentOrJSX`                                     | `undefined` | The left icon for the collapse header.                                                                                                                                                                        |
-| `className`      | `string`                                             | `""`    | Custom classes to apply to the collapse container.                                                                                                                                                            |
-| `variant`        | `Variant`                                            | `"neutral"` | The variant color of the component.
-| `rounded`        | `boolean`                                             | `false` | Determines whether the collapse should have rounded corners or not.
-| `defaultExpand`  | `boolean`                                             | `false` | Determines whether the collapse should be expanded by default.
+| Name | Type | Required | Default | Description |
+|------|------|----------|---------|-------------|
+| `className` | `string` | Optional |  | Additional class names to apply to the collapse |
+| `headerContent` | `string` &#124; `ReactNode` | Required|  | The content for the collapse header. |
+| `leftIcon` | `ComponentOrJSX` | Optional |  | You can pass in either a functional component or JSX element that renders an icon to the left of the text  |
+| `variant` | [Variant](Variants#variant) | optional | `"neutral"` | The color variant of the collapse.|
+| `rounded` | `boolean` | Optional | false | Determines whether the collapse should have rounded corners or not. |
+| `defaultExpand` | `boolean` | Optional | false | Determines whether the collapse should be expanded by default. |
 
 
 ## Examples
