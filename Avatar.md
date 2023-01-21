@@ -8,7 +8,7 @@ For styling specifics, please see: https://daisyui.com/components/avatar/
 |------|------|---------|----------|-------------|
 | `isPlaceholder` | boolean | false | Optional | Determines whether the avatar should be a placeholder or not. |
 | `className` | string |  | Optional | Additional class names to be added to the Avatar |
-| `status` | `"online"` &#124; `"offline"` | | Optional | The status of the avatar. `"online"` or `"offline"`|
+| `status` | `"online"` &#124; `"offline"` | | Optional | The status of the avatar.|
 | `contentClasses` | string | | Optional | Additional classes to apply to the content warapper of the avatar. This is typically where you would add sizing & spacing for the avatar |
 | `onClick` | `MouseEventHandler<HTMLButtonElement>` | | Optional | Callback function that is called when the avatar is clicked |
 
