@@ -1,10 +1,11 @@
-A component for creating select-esque dropdown menus.
+Components for creating select-esque dropdown menus.
 
 For styling specifics, please see https://daisyui.com/components/dropdown/
 
 # Dropdown
-## Props
+This is the main dropdown wrapper component. It is generally used alongside the [Button Component](Button), The DropdownMenu component (see below), and the [Menu Item Component](MenuItem).
 
+## Props
 |Name|Type|Required|Default|Description|
 |----|----|-------|-------|-----------|
 |`id`|string|false||The id of the dropdown element.|
@@ -14,7 +15,8 @@ For styling specifics, please see https://daisyui.com/components/dropdown/
 |`isOpen`|boolean|false|false|If true, the dropdown will be open.|
 |`hover`|boolean|false|false|If true, the dropdown will open on hover.|
 
-# DropdownMenu
+# Dropdown Menu
+This component handles wrapping the menu items supplied to.
 
 ## Props
 |Name|Type|Required|Default|Description|
