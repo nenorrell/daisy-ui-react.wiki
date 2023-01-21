@@ -25,7 +25,7 @@ import { Dropdown, MenuItem} from 'daisy-ui-react-components';
 const SomeComponent = ()=>{
     return (
         <Dropdown
-            className="shadow w-52"
+            menuClassName="shadow w-52"
             variant="primary"
             button={<Button className="m-2">Test Dropdown</Button>}
         >
