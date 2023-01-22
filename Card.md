@@ -5,7 +5,7 @@ For styling specifics, please see https://daisyui.com/components/card/
 # Card
 This is the main Card wrapper. Use the other card building block components below in unison with this component to build your cards in a variety of different ways & layouts. 
 
-## props
+## Props
 |Name|Type|Required|Default|Description|
 |--- |--- |--- |--- |--- |
 |`id`|string|Optional||The HTML id attribute of the card.|
@@ -20,7 +20,7 @@ This is the main Card wrapper. Use the other card building block components belo
 # Card Body
 The body section of the card.
 
-## props
+## Props
 |Name|Type|Required|Default|Description|
 |--- |--- |--- |--- |--- |
 |`id`|string|Optional| |The HTML id attribute of the card body section.|
@@ -30,7 +30,7 @@ The body section of the card.
 # Card Title
 The title section of the card. Typically a child of `CardBody`
 
-## props
+## Props
 |Name|Type|Required|Default|Description|
 |--- |--- |--- |--- |--- |
 |`id`|string|Optional| |The HTML id attribute of the card title section.|
@@ -39,7 +39,7 @@ The title section of the card. Typically a child of `CardBody`
 # Card Actions
 The actions section of the card. Typically a child of `CardBody`.
 
-## props
+## Props
 |Name|Type|Required|Default|Description|
 |--- |--- |--- |--- |--- |
 |`id`|string|Optional| |The HTML id attribute of the card actions section.|
