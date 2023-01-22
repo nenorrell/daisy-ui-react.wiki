@@ -3,5 +3,9 @@
   - [Installing dependencies](Setup#install-daisy-ui)
   - [Setting up Daisy UI react components](Setup#installation--setup-of-daisy-ui-react-components)
 - [Components](Components)
+  - [Action Components](Components#actions)
+  - [Data Display Components](Components#data-display)
+  - [Navigation Components](Components#navigation)
+
 - [Contributing](https://github.com/nenorrell/daisy-ui-react/blob/master/CONTRIBUTING.md)
   - [Pull Request Guidelines](Pull-Request-Guidelines)
