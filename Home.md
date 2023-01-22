@@ -1,8 +1,9 @@
 ![Logo](https://raw.githubusercontent.com/nenorrell/daisy-ui-react/master/public/logo_no_bg.png)
-
-## Welcome to the documentation for the Daisy UI React Components library!
 > ![badge-warning][badge-warning]<br>
 > This library is still in Alpha, so components are subject to breaking changes between versions
+
+
+## Welcome to the documentation for the Daisy UI React Components library!
 
 Here, you'll find detailed information on each component, including props, usage, and examples.
 
