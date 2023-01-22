@@ -12,7 +12,8 @@ For styling specifics please see https://daisyui.com/components/swap/
 | `onClick` | MouseEventHandler | Optional | | A callback that fires off when the swap is clicked |
 
 ## Children
-### ⚠️ Children for `Swap` work a little different 
+> ![badge-warning][badge-warning]<br>
+> This library is still in Alpha, so components are subject to breaking changes between versions
 
 Swap _**requires exactly two**_ root children that are [ReactNodes](https://react-typescript-cheatsheet.netlify.app/docs/advanced/types_react_api/#typesreact). This component will throw an error if more than two root children are passed to it. 
 
@@ -45,3 +46,9 @@ const SomeComponent = ()=>{
     )
 }
 ```
+
+[badge-info]: https://github.com/Mqxx/GitHub-Markdown/blob/main/blockquotes/badge/info.svg 'Info'
+[badge-issue]: https://github.com/Mqxx/GitHub-Markdown/blob/main/blockquotes/badge/issue.svg 'Issue'
+[badge-check]: https://github.com/Mqxx/GitHub-Markdown/blob/main/blockquotes/badge/check.svg 'Check'
+[badge-warning]: https://github.com/Mqxx/GitHub-Markdown/blob/main/blockquotes/badge/warning.svg 'Warning'
+[badge-error]: https://github.com/Mqxx/GitHub-Markdown/blob/main/blockquotes/badge/error.svg 'Error'
