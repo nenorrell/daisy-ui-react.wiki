@@ -14,3 +14,12 @@ This library is designed to simplify the integration of Daisy UI into React proj
 
 ## How do I use these components?
 Usage will vary by each component. For specific usage, please see the [individual component docs](Components)
+
+&nbsp;
+&nbsp;
+
+***
+
+<div align="center">
+    <img width="100px" style="margin:auto" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/React-icon.svg/2300px-React-icon.svg.png" />
+</div>
