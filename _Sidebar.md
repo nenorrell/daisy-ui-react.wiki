@@ -16,6 +16,7 @@
   - [Modal Frame](Modal-Frame)
   - [Modal](Modal)
   - [Confirm Modal](Confirm-Modal)
+- [Swap](Swap)
 
 ### Data Display
 - [Alert](Alert)
