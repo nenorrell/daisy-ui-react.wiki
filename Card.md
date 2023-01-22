@@ -9,7 +9,7 @@ This is the main Card wrapper. Use the other card building block components belo
 |Name|Type|Required|Default|Description|
 |--- |--- |--- |--- |--- |
 |`id`|string|Optional||The HTML id attribute of the card.|
-|`className`|string|Optional||Custom classes to apply to the card.|
+|`className`|string|Optional||Additional classes to apply to the card.|
 |`variant`| [Variant](Variants#variant) | Optional | `"neutral"` | The color variant of the card.|
 |`isBordered`|boolean|Optional|false|If true, adds a border to the card element.|
 |`imageFull`|boolean|Optional|false|If true, it makes the image take up the full width of the card.|
@@ -24,7 +24,7 @@ The body section of the card.
 |Name|Type|Required|Default|Description|
 |--- |--- |--- |--- |--- |
 |`id`|string|Optional| |The HTML id attribute of the card body section.|
-|`className`|string|Optional| |Custom classes to apply to the card body section.|
+|`className`|string|Optional| |Additional classes to apply to the card body section.|
 
 
 # Card Title
@@ -34,7 +34,7 @@ The title section of the card. Typically a child of `CardBody`
 |Name|Type|Required|Default|Description|
 |--- |--- |--- |--- |--- |
 |`id`|string|Optional| |The HTML id attribute of the card title section.|
-|`className`|string|Optional| |Custom classes to apply to the card title section.|
+|`className`|string|Optional| |Additional classes to apply to the card title section.|
 
 # Card Actions
 The actions section of the card. Typically a child of `CardBody`.
@@ -43,7 +43,7 @@ The actions section of the card. Typically a child of `CardBody`.
 |Name|Type|Required|Default|Description|
 |--- |--- |--- |--- |--- |
 |`id`|string|Optional| |The HTML id attribute of the card actions section.|
-|`className`|string|Optional| |Custom classes to apply to the card actions section.|
+|`className`|string|Optional| |Additional classes to apply to the card actions section.|
 
 
 ## Examples
