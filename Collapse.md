@@ -24,8 +24,9 @@ The main wrapper for collapse components. Collapse expects exactly 2 children: a
 >
 > **Child #2** - The first child passed into `Collapse` is the collapse body component.
 >
-> YOU DO NOT HAVE TO USE THE PROVIDED `CollapseTitle` or `CollapseBody` COMPONENTS
-> NOTE: If you decide to not use these components, you will however need to make sure that their replacements have at least the same props (they can still have additional props, just need to meet the minimum requirements) as the provided components
+> _**YOU DO NOT HAVE TO USE THE PROVIDED `CollapseTitle` or `CollapseBody` COMPONENTS**_
+> 
+> **NOTE:** If you decide to not use these components, you will however need to make sure that their replacements have at least the same props (they can still have additional props, just need to meet the minimum requirements) as the provided components
 
 &nbsp;
 
