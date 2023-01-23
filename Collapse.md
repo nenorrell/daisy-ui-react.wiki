@@ -1,68 +1,65 @@
-A collapsible container used for showing and hiding content.
+The Collapse component allows you to build collapse elements. Complete with expand toggle functionality built right in!
+
+For styling specifics please see https://daisyui.com/components/collapse/
+
+# Collapse
+The main wrapper for collapse components. Collapse expects exactly 2 children: a collapse title & a collapse body
 
 ## Props
+|Name|Type|Required|Default|Description|
+|--- |--- |--- |--- |--- |
+| `className` | string | Optional | | Additional classes to apply to the collapse |
+| `defaultExpand ` | boolean | Optional | false | If true, it will expand the collapse by default |
+| `parentCollapse ` | boolean | Optional | | This is for when you're using nested collapses. Unfortunately, the expand animation does not currently work great for nested collapses. Marking this as true will mark this collapse as a parent & will disable the smooth expand for it (the parent) but will still allow for smooth expand for the children collapses |
+| `onClick` | MouseEventHandler | Optional | | A callback that fires when either the body or title are clicked |
 
-| Prop               | Type                    | Default     | Description                                                                 |
-| ------------------ | ----------------------- | ----------- | --------------------------------------------------------------------------- |
-| `className`        | `string`                | `""`        | Custom classname to apply to the collapse container.                        |
-| `defaultExpand`    | `boolean`               | `false`     | Determines whether the collapse should be expanded by default.              |
-| `headerContent`    | `string` or `ReactNode` |             | The content for the collapse header.                                        |
-| `headerClasses`    | `string`                | `""`        | Additional classname to apply to the collapse header.                       |
-| `leftIcon`         | `ComponentOrJSX`        | `undefined` | The left icon for the collapse header.                                      |
-| `leftIconClasses`  | `string`                | `""`        | Additional classname to apply to the left icon.                             |
-| `rightIcon`        | `ComponentOrJSX`        | `undefined` | The right icon for the collapse header.                                     |
-| `rightIconClasses` | `string`                | `""`        | Additional classname to apply to the right icon.                            |
-| `parentCollapse`     | `boolean`               | `false`     | This is for when you're using nested collapses. Unfortunately, the expand animation does not currently work great for nested collapses. Marking this as true will mark this collapse as a parent & will disable the smooth expand for it (the parent) but will still allow for smooth expand for the children collapses.          |
-| `rounded`          | `boolean`               | `false`     | Determines whether the collapse should have rounded corners or not.         |
-| `onClick`          | `Function`              | `undefined` | Callback function that will be invoked when the collapse header is clicked. |
+&nbsp;
 
+> ![badge-info][badge-info]<br>
+> Children for `Collapse` work a little different 
+> Collapse _**requires exactly two**_ root children that are [ReactNodes](https://react-typescript-cheatsheet.netlify.app/docs/advanced/types_react_api/#typesreact). This component will throw an error if more or less than two root children are passed to it.
+> This is due to the assumptions the Collapse component makes about children:
+>
+> **Child #1** - The first child passed into `Collapse` is the collapse title component.
+>
+> **Child #2** - The first child passed into `Collapse` is the collapse body component.
+>
+> YOU DO NOT HAVE TO USE THE PROVIDED `CollapseTitle` or `CollapseBody` COMPONENTS
+> NOTE: If you decide to not use these components, you will however need to make sure that their replacements have at least the same props (they can still have additional props, just need to meet the minimum requirements) as the provided components
 
-## Notes
-
-* The `onClick` is only available on the headerContent and it will be called when the header is clicked
-* Nested collapses are a little finnicky as things currently stand. Please see `parentCollapse` above for more details
-
+&nbsp;
 
 ## Examples
 
-```javascript
-import { Collapse } from 'daisy-ui-react-components';
+```Javascript
+import { Collapse, CollapseTitle, CollapseBody } from 'daisy-ui-react-components';
+import { ArrowDownIcon, Cog6ToothIcon } from "@heroicons/react/24/solid";
 
-function MyComponent() {
-  const handleClick = e => {
-    console.log('Collapse header clicked', e);
-  }
+const SomeComponent = ()=>{
+    return (
+        <>
+            <Collapse className="w-1/2 m-5" defaultExpand>
+                <CollapseTitle
+                    className="bg-base-300 rounded-t-md"
+                    RightIcon={<ArrowDownIcon className="h-5 w-5"/>}
+                >
+                    <div className="mr-4">
+                        <Cog6ToothIcon className="h-5 w-5" />
+                    </div>
+                    <h2 className="w-full text-2xl">Settings</h2>
+                </CollapseTitle>
 
-  return (
-    <div>
-      <Collapse
-        className="w-1/2"
-        headerContent="Hello"
-        headerClasses="bg-base-200 rounded-t-md"
-        leftIcon={<FontAwesomeIcon icon={faGitlab} />}
-        rightIcon={ArrowDownIcon}
-      >
-        <div className="bg-base-300">
-          <p className="p-4">Hey everyone</p>
-        </div>
-      </Collapse>
-
-      <Collapse headerContent="Click me to expand/collapse" onClick={handleClick}>
-        <p>This is some expandable content</p>
-      </Collapse>
-
-      <Collapse headerContent="Click me to expand/collapse" >
-        <p>This is some expandable content</p>
-      </Collapse>
-
-      <Collapse headerContent="Click me to expand/collapse" defaultExpand={true}>
-        <p>This is some expandable content that is expanded by default</p>
-      </Collapse>
-
-      <Collapse headerContent={<div>Custom header content</div>} leftIcon={<MyCustomIcon />} className="my-custom-class">
-        <p>This is some expandable content with custom header content and a custom left icon</p>
-      </Collapse>
-    </div>
-  )
+                <CollapseBody className="bg-base-200">
+                    <p className="p-4">My settings content</p>
+                </CollapseBody>
+            </Collapse>
+        </>
+    )
 }
 ```
+
+[badge-info]: https://github.com/Mqxx/GitHub-Markdown/blob/main/blockquotes/badge/info.svg 'Info'
+[badge-issue]: https://github.com/Mqxx/GitHub-Markdown/blob/main/blockquotes/badge/issue.svg 'Issue'
+[badge-check]: https://github.com/Mqxx/GitHub-Markdown/blob/main/blockquotes/badge/check.svg 'Check'
+[badge-warning]: https://github.com/Mqxx/GitHub-Markdown/blob/main/blockquotes/badge/warning.svg 'Warning'
+[badge-error]: https://github.com/Mqxx/GitHub-Markdown/blob/main/blockquotes/badge/error.svg 'Error'
