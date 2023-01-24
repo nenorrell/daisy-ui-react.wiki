@@ -8,3 +8,4 @@
   - [Navigation Components](Components#navigation)
 - [Contributing](https://github.com/nenorrell/daisy-ui-react/blob/master/CONTRIBUTING.md)
   - [Pull Request Guidelines](Pull-Request-Guidelines)
+- [Coming Soon](Coming-Soon)
