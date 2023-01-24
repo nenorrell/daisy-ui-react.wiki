@@ -1,6 +1,4 @@
-A simpler version of the Collapse component that provides an easy way to create collapsible content with a header.
-
-The SimpleCollapse component is built on top of the `Collapse` component, only abstracts away some of the `Collapse` component complexity. It also provides things like `Variant` support, which the `Collapse` component does not have.
+A simpler version of the Collapse component that provides an easy way to create collapsible content with a header. The `SimpleCollapse` component is built on top of the `Collapse`, `CollapseTitle`, & `CollapseBody` components. 
 
 ## Props
 
@@ -23,16 +21,17 @@ import { CogIcon } from "@heroicons/react/24/solid";
 function Example() {
     return (
         <div>
-            <SimpleCollapse headerContent="Click me to expand" leftIcon={CogIcon}>
+            <SimpleCollapse headerContent="Click me to expand" LeftIcon={CogIcon}>
                 <p>This is the collapsible content</p>
             </SimpleCollapse>
 
-            <SimpleCollapse headerContent="I am expanded by default" leftIcon={CogIcon} defaultExpand>
+            <SimpleCollapse headerContent="I am expanded by default" LeftIcon={CogIcon} defaultExpand>
                 <p>This content will be visible on page load</p>
             </SimpleCollapse>
 
             <SimpleCollapse headerContent="I am rounded" rounded>
                 <p>This content has rounded corners</p>
+                <p>You can also have multiple children</p>
             </SimpleCollapse>
         </div>
     );
