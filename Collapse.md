@@ -44,7 +44,7 @@ The wrapper for `collapse-title`. It's expected that this is used as the first c
 &nbsp;
 
 # Collapse Body
-The wrapper for `collapse-title`. It's expected that this is used as the second child of `Collapse`
+The wrapper for `collapse-body`. It's expected that this is used as the second child of `Collapse`
 
 ## Props
 |Name|Type|Required|Default|Description|
