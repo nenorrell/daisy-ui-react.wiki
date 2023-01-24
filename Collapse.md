@@ -30,6 +30,31 @@ The main wrapper for collapse components. Collapse expects exactly 2 children: a
 
 &nbsp;
 
+# Collapse Title
+The wrapper for `collapse-title`. It's expected that this is used as the first child of `Collapse`
+
+## Props
+|Name|Type|Required|Default|Description|
+|--- |--- |--- |--- |--- |
+| `className` | string | Optional | | Additional classes to apply to the collapse |
+| `isExpanded` | boolean | Optional | false | If true, it will display the expanded state of the collapse title |
+| `RightIcon` | ReactNode | Optional | [ChevronDown](https://heroicons.com/) | Allows you to pass in an override for the right icon |
+| `onClick` | MouseEventHandler | Optional | | A callback that fires when either the body or title are clicked |
+
+&nbsp;
+
+# Collapse Body
+The wrapper for `collapse-title`. It's expected that this is used as the second child of `Collapse`
+
+## Props
+|Name|Type|Required|Default|Description|
+|--- |--- |--- |--- |--- |
+| `className` | string | Optional | | Additional classes to apply to the collapse |
+| `isExpanded` | boolean | Optional | false | If true, it will display the expanded state of the collapse body |
+
+&nbsp;
+
+
 ## Examples
 
 ```Javascript
