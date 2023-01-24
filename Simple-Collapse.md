@@ -8,7 +8,7 @@ The SimpleCollapse component is built on top of the `Collapse` component, only a
 |------|------|----------|---------|-------------|
 | `className` | `string` | Optional |  | Additional class names to apply to the collapse |
 | `headerContent` | `string` &#124; `ReactNode` | Required|  | The content for the collapse header. |
-| `leftIcon` | `ComponentOrJSX` | Optional |  | You can pass in either a functional component or JSX element that renders an icon to the left of the text  |
+| `LeftIcon` | [ReactNode](https://react-typescript-cheatsheet.netlify.app/docs/advanced/types_react_api/#typesreact) | Optional |  | You can pass in either a functional component or JSX element that renders an icon to the left of the text  |
 | `variant` | [Variant](Variants#variant) | Optional | `"neutral"` | The color variant of the collapse.|
 | `rounded` | `boolean` | Optional | false | Determines whether the collapse should have rounded corners or not. |
 | `defaultExpand` | `boolean` | Optional | false | Determines whether the collapse should be expanded by default. |
