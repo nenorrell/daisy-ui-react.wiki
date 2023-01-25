@@ -6,9 +6,9 @@ For styling specifics, please see: https://daisyui.com/components/button-group/
 
 | Name | Type | Default | Required | Description |
 |------|------|---------|----------|-------------|
-| `id` | string |  |  | The HTML id attribute for the Button Group |
-| `className` | string |  |  | Additional class names to be added to the button group |
-| `isVertical` | boolean | false | false | Displays the button group vertically rather than horizontally |
+| `id` | string |  | Optional | The HTML id attribute for the Button Group |
+| `className` | string |  | Optional | Additional class names to be added to the button group |
+| `isVertical` | boolean | false | Optional | Displays the button group vertically rather than horizontally |
 
 ## example
 
