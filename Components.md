@@ -27,6 +27,14 @@
   - [Menu](Menu)
   - [Menu Item](Menu-Item)
 
+## Layout
+- Drawer
+  - [Drawer](Drawer)
+  - [Drawer Content](Drawer#Drawer-Content)
+  - [Drawer Side](Drawer#Drawer-Side)
+  - [Drawer Toggle](Drawer#Drawer-Toggle)
+- [Button Group](Button-Group)
+
 ## Common Props
 - [Variants](Variants)
 - [Size](Size)
