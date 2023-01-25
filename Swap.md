@@ -5,8 +5,8 @@ For styling specifics please see https://daisyui.com/components/swap/
 ## Props
 |Name|Type|Required|Default|Description|
 |--- |--- |--- |--- |--- |
-| `id` | string | Optional | | The HTML id attribute of the card. |
-| `className` | string | Optional | | Additional classes to apply to the card. |
+| `id` | string | Optional | | The HTML id attribute of the swap. |
+| `className` | string | Optional | | Additional classes to apply to the swap. |
 | `isActive` | boolean | Optional | false | If true, it will activate the swap and inverse the swap toggle |
 | `transition` | `"flip"` &#124; `"rotate"` | Optional | | Will change the transition animation of the swap accordingly |
 | `onClick` | MouseEventHandler | Optional | | A callback that fires off when the swap is clicked |
