@@ -6,6 +6,7 @@
   - [Action Components](Components#actions)
   - [Data Display Components](Components#data-display)
   - [Navigation Components](Components#navigation)
+  - [Layout Components](Components#layout)
 - [Contributing](https://github.com/nenorrell/daisy-ui-react/blob/master/CONTRIBUTING.md)
   - [Pull Request Guidelines](Pull-Request-Guidelines)
 - [Coming Soon](Coming-Soon)
