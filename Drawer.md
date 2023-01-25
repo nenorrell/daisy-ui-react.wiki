@@ -15,7 +15,7 @@ This is the main wrapper component for a drawer
 
 &nbsp;
 
-# DrawerContent
+# Drawer Content
 This is the wrapper component for the drawer's content section
 
 ## Props
@@ -25,7 +25,7 @@ This is the wrapper component for the drawer's content section
 
 &nbsp;
 
-# DrawerSide
+# Drawer Side
 This is the wrapper component for the drawer's side content section
 
 ## Props
@@ -35,7 +35,7 @@ This is the wrapper component for the drawer's side content section
 
 &nbsp;
 
-# DrawerToggle
+# Drawer Toggle
 Optionally add in a button to toggle the Drawer. This is generally only omitted when `isMobile` is set on the Drawer component.
 
 ## Props
