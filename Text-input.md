@@ -7,7 +7,6 @@ This is the main TextInput wrapper component. For styling specifics, please see 
 | ----------- | --------------------------------------------- | -------- | ------- | ------------------------------------------------------------ |
 | `id`        | string                                        | false    |         | The id of the input element.                                 |
 | `name`      | string                                        | false    |         | The name of the input element.                               |
-| `type`      | string                                        | false    | 'text'  | The type of the input element.                                |
 | `value`     | string                                        | false    |         | The value of the input element.                               |
 | `placeholder` | string                                      | false    |         | The placeholder text of the input element.                    |
 | `className` | string                                        | false    |         | Custom classes to apply to the input element.                 |
