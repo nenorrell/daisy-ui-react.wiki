@@ -84,8 +84,8 @@ const SomeComponent = ()=>{
 }
 ```
 
-[badge-info]: https://github.com/Mqxx/GitHub-Markdown/blob/main/blockquotes/badge/info.svg 'Info'
-[badge-issue]: https://github.com/Mqxx/GitHub-Markdown/blob/main/blockquotes/badge/issue.svg 'Issue'
-[badge-check]: https://github.com/Mqxx/GitHub-Markdown/blob/main/blockquotes/badge/check.svg 'Check'
-[badge-warning]: https://github.com/Mqxx/GitHub-Markdown/blob/main/blockquotes/badge/warning.svg 'Warning'
-[badge-error]: https://github.com/Mqxx/GitHub-Markdown/blob/main/blockquotes/badge/error.svg 'Error'
+[badge-info]: https://raw.githubusercontent.com/nenorrell/GitHub-Markdown-badges/main/blockquotes/badge/light-theme/info.svg 'Info'
+[badge-issue]: https://raw.githubusercontent.com/nenorrell/GitHub-Markdown-badges/main/blockquotes/badge/light-theme/issue.svg 'Issue'
+[badge-check]: https://raw.githubusercontent.com/nenorrell/GitHub-Markdown-badges/main/blockquotes/badge/light-theme/success.svg 'Success'
+[badge-warning]: https://raw.githubusercontent.com/nenorrell/GitHub-Markdown-badges/main/blockquotes/badge/light-theme/warning.svg 'Warning'
+[badge-error]: https://raw.githubusercontent.com/nenorrell/GitHub-Markdown-badges/main/blockquotes/badge/light-theme/error.svg 'Error'
