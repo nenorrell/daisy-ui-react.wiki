@@ -11,8 +11,10 @@ This is the main Checkbox wrapper component. For styling specifics, please see h
 
 ## Examples
 
+## Examples
+
 ```Javascript
-import { Checkbox } from 'daisy-ui-react-components';
+import {FormControl, FormLabel, Checkbox} from 'daisy-ui-react-components';
 
 const SomeComponent = ()=>{
     return (
@@ -23,9 +25,7 @@ const SomeComponent = ()=>{
                 </FormLabel>
             </FormControl>
 
-            <Checkbox className="my-2 mx-4" id="my-checkbox" defaultChecked>
-                <span className="ml-2">Checkbox label</span>
-            </Checkbox>
+            <Checkbox className="my-2 mx-4" id="my-checkbox" defaultChecked />
         </>
     )
 }
