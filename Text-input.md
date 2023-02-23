@@ -15,7 +15,7 @@ This is the main TextInput wrapper component. For styling specifics, please see 
 | `readOnly`  | boolean                                       | false    | false   | If `true`, the input element will be read-only.               |
 | `onChange`  | (event: React.ChangeEvent<HTMLInputElement>) => void | false    |         | Function to be executed when the value of the input element changes. |
 | `scale`     | [Size](Size#size)                             | false    | 'md'    | The size of the input element.                                |
-| `variant`   | [NoBaseNoNeutralVariant](Variants#no-base-no-neutral-variant)   | false    | 'primary' | The color variant of the input element.                       |
+| `variant`   | [NoBaseNoNeutralVariant](Variants#no-base-no-neutral-variant)   | false    | | The color variant of the input element.                       |
 
 ## Examples
 
