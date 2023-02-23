@@ -1,4 +1,3 @@
-# Toggle
 This is the main toggle wrapper component. It creates a checkbox with the appropriate styling for a toggle switch. For styling specifics, please see https://daisyui.com/components/toggle/
 
 ## Props
