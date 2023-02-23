@@ -7,9 +7,7 @@ This is the main Checkbox wrapper component. For styling specifics, please see h
 |`id`|string|false||The id of the checkbox element.|
 |`className`|string|false||Custom classes to apply to the checkbox element.|
 |`scale`| [Size](Size#size) | Optional | "md" | The size of the checkbox.|
-|`variant`| [Variant](Variants#variant) |false| "primary" | The color variant of the checkbox.|
-|`isDisabled`|boolean|false|false|If true, the checkbox will be disabled.|
-|`isChecked`|boolean|false|false|If true, the checkbox will be checked.|
+|`variant`| [NoBaseNoNeutralVariant](Variants#no-base-no-neutral-variant) |false| "primary" | The color variant of the checkbox.|
 
 ## Examples
 
