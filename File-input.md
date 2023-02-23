@@ -1,4 +1,3 @@
-# File Input
 This is the main File Input wrapper component. For styling specifics, please see https://daisyui.com/components/file-input/
 
 ## Props
