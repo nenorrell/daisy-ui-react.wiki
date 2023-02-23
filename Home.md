@@ -28,8 +28,8 @@ Usage will vary by each component. For specific usage, please see the [individua
     <img width="100px" style="margin:auto" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/React-icon.svg/2300px-React-icon.svg.png" />
 </div>
 
-[badge-info]: https://github.com/Mqxx/GitHub-Markdown/blob/main/blockquotes/badge/info.svg 'Info'
-[badge-issue]: https://github.com/Mqxx/GitHub-Markdown/blob/main/blockquotes/badge/issue.svg 'Issue'
-[badge-check]: https://github.com/Mqxx/GitHub-Markdown/blob/main/blockquotes/badge/check.svg 'Check'
-[badge-warning]: https://github.com/Mqxx/GitHub-Markdown/blob/main/blockquotes/badge/warning.svg 'Warning'
-[badge-error]: https://github.com/Mqxx/GitHub-Markdown/blob/main/blockquotes/badge/error.svg 'Error'
+[badge-info]: https://raw.githubusercontent.com/nenorrell/GitHub-Markdown-badges/main/blockquotes/badge/light-theme/info.svg 'Info'
+[badge-issue]: https://raw.githubusercontent.com/nenorrell/GitHub-Markdown-badges/main/blockquotes/badge/light-theme/issue.svg 'Issue'
+[badge-check]: https://raw.githubusercontent.com/nenorrell/GitHub-Markdown-badges/main/blockquotes/badge/light-theme/success.svg 'Success'
+[badge-warning]: https://raw.githubusercontent.com/nenorrell/GitHub-Markdown-badges/main/blockquotes/badge/light-theme/warning.svg 'Warning'
+[badge-error]: https://raw.githubusercontent.com/nenorrell/GitHub-Markdown-badges/main/blockquotes/badge/light-theme/error.svg 'Error'
