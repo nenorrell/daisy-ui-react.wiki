@@ -4,6 +4,8 @@
 ### Baseless Variant
 `"primary"|"secondary"|"accent"|"neutral"|"info"|"success"|"error"|"warning"`
 
+### No Base No Neutral Variant
+`"primary"|"secondary"|"accent"|"info"|"success"|"error"|"warning"`
 
 ### Status Variant
 `"info"|"success"|"error"|"warning"`
