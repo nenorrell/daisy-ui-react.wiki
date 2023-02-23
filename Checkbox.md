@@ -1,4 +1,3 @@
-# Checkbox
 This is the main Checkbox wrapper component. For styling specifics, please see https://daisyui.com/components/checkbox/
 
 ## Props
