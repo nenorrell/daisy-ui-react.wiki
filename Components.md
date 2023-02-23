@@ -35,6 +35,16 @@
   - [Drawer Toggle](Drawer#Drawer-Toggle)
 - [Button Group](Button-Group)
 
+## Data Input
+- [Checkbox](Checkbox)
+- [File input](File-input)
+- [Radio](Radio)
+- [Range](Range)
+- [Select](Select)
+- [Text input](Text-input)
+- [Textarea](Textarea)
+- [Toggle](Toggle)
+
 ## Common Props
 - [Variants](Variants)
 - [Size](Size)
