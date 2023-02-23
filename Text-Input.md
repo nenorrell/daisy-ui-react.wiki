@@ -1,5 +1,3 @@
-# TextInput
-
 This is the main TextInput wrapper component. For styling specifics, please see https://daisyui.com/components/input/
 
 ## Props
