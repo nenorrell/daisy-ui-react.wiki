@@ -19,7 +19,7 @@ const SomeComponent = ()=>{
         <div className="col-span-3 m-2 text-center">
             <FileInput variant="primary" />
             <FileInput variant="accent" />
-            <FileInput variant="secondary" />
+            <FileInput variant="secondary" scale="lg" />
             <FileInput variant="info" isGhost/>
             <FileInput variant="info" isBordered/>
             <FileInput variant="info" isBordered isGhost/>
