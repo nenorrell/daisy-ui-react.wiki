@@ -37,6 +37,9 @@
 
 ## Data Input
 - [Checkbox](Checkbox)
+- Form
+  - [Form Label](Form-Label)
+  - [Form Control](Form-Control)
 - [File input](File-input)
 - [Radio](Radio)
 - [Range](Range)
