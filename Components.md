@@ -21,6 +21,9 @@
 - Collapses
   - [Collapse](Collapse)
   - [Simple Collapse](Simple-Collapse)
+- [Progress](Progress)
+- [Radial Progress](Radial-Progress)
+
 
 ## Navigation
 - Menu
